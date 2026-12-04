@@ -80,6 +80,7 @@ namespace Sistema
         private void btn_voltar_Click(object sender, EventArgs e)
         {
             Hide();
+
         }
 
         private void btn_enviar_Click(object sender, EventArgs e)

@@ -48,5 +48,9 @@ namespace Sistema
             
         }
 
+        private void btn_voltar_Click(object sender, EventArgs e)
+        {
+            Hide();
+        }
     }
 }
